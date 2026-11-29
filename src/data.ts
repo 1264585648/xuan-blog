@@ -20,7 +20,7 @@ export type PostSection = {
   }
 }
 
-export type PostCategory = '后端' | 'Agent' | 'MCP' | '服务器' | 'AI 订阅' | '海外订阅'
+export type PostCategory = '后端' | 'Agent' | 'MCP' | '服务器' | 'AI 订阅' | '海外订阅' | 'AI 基础'
 
 export type Post = {
   id: string
@@ -60,7 +60,7 @@ export type ProjectItem = {
   repoUrl: string
 }
 
-export const categories = ['全部', '后端', 'Agent', 'MCP', '服务器', 'AI 订阅', '海外订阅'] as const
+export const categories = ['全部', '后端', 'Agent', 'MCP', '服务器', 'AI 订阅', '海外订阅', 'AI 基础'] as const
 
 export const shelves: Shelf[] = [
   {
@@ -110,6 +110,13 @@ export const shelves: Shelf[] = [
     index: '07',
     title: 'AI 会员免费领与官方福利',
     description: '按官方页面核实 Google AI Pro、ChatGPT Business 等 AI 会员的免费领取与试用活动，讲清资格、领取步骤、扣费与取消避坑。',
+    count: 1,
+  },
+  {
+    id: 'ai-basics',
+    index: '08',
+    title: 'AI 基础概念，讲人话',
+    description: 'Token、上下文窗口、幻觉、推理模型、模型选型：用实测和官方资料，把用 AI 天天碰到却没人讲清的概念讲明白。',
     count: 1,
   },
 ]
@@ -339,7 +346,7 @@ const allParsedPosts: Post[] = Object.entries(markdownFiles)
     const [, month = '01', day = '01'] = date.split('-')
     const shortDate = `${month}.${day}`
     const category = (
-      ['后端', 'Agent', 'MCP', '服务器', 'AI 订阅', '海外订阅'].includes(meta.category)
+      ['后端', 'Agent', 'MCP', '服务器', 'AI 订阅', '海外订阅', 'AI 基础'].includes(meta.category)
         ? meta.category
         : '后端'
     ) as PostCategory
