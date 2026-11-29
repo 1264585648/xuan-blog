@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="520" fill="#f7f6f0"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3d6b52"/>
+    </marker>
+  </defs>
+  <text x="480" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">好提示词是改出来的，不是一次想出来的</text>
+
+  <!-- loop nodes -->
+  <g font-size="18">
+    <rect x="370" y="90" width="220" height="86" rx="14" fill="#3d6b52"/>
+    <text x="480" y="127" text-anchor="middle" font-weight="700" fill="#fff" font-size="20">① 想清楚要什么</text>
+    <text x="480" y="156" text-anchor="middle" fill="#dfeae2" font-size="15">结果给谁看、什么格式</text>
+
+    <rect x="650" y="230" width="240" height="86" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="770" y="267" text-anchor="middle" font-weight="700" fill="#22302a" font-size="20">② 写一个简单的提示</text>
+    <text x="770" y="296" text-anchor="middle" fill="#5b625e" font-size="15">先别追求完美</text>
+
+    <rect x="370" y="370" width="220" height="86" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="480" y="407" text-anchor="middle" font-weight="700" fill="#22302a" font-size="20">③ 看看结果</text>
+    <text x="480" y="436" text-anchor="middle" fill="#5b625e" font-size="15">哪里不对、缺了什么</text>
+
+    <rect x="70" y="230" width="240" height="86" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="190" y="267" text-anchor="middle" font-weight="700" fill="#22302a" font-size="20">④ 补充、修改提示</text>
+    <text x="190" y="296" text-anchor="middle" fill="#5b625e" font-size="15">加背景、加要求、拆步骤</text>
+  </g>
+
+  <path d="M595 150 Q 720 160 760 222" fill="none" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M760 322 Q 720 400 598 410" fill="none" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M365 410 Q 230 400 196 324" fill="none" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M196 224 Q 230 160 362 150" fill="none" stroke="#3d6b52" stroke-width="2.5" stroke-dasharray="6 6" marker-end="url(#a)"/>
+
+  <path d="M316 292 H640" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="478" y="280" text-anchor="middle" font-size="16" fill="#3d6b52">改完再试一次</text>
+  <text x="480" y="486" text-anchor="middle" font-size="15" fill="#5b625e">②→③→④ 循环几轮，直到结果够用为止</text>
+  <text x="480" y="510" text-anchor="middle" font-size="14" fill="#8a8f8b">虚线：做着做着发现需求本身没想清楚，就回到第一步</text>
+</svg>

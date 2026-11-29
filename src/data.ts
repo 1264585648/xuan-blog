@@ -115,9 +115,9 @@ export const shelves: Shelf[] = [
   {
     id: 'ai-basics',
     index: '08',
-    title: 'AI 基础概念，讲人话',
-    description: 'Token、上下文窗口、幻觉、推理模型、模型选型：用实测和官方资料，把用 AI 天天碰到却没人讲清的概念讲明白。',
-    count: 1,
+    title: '生成式 AI 通识课（10 讲）',
+    description: '沿着吴恩达《Generative AI for Everyone》的讲法：先弄懂它是什么、能做什么，再学会用它做项目，最后看清它对工作和社会的影响。不写代码也能读懂。',
+    count: 10,
   },
 ]
 

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="500" fill="#f7f6f0"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3d6b52"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">RAG：先查资料，再把资料和问题一起交给模型</text>
+
+  <!-- question -->
+  <rect x="40" y="110" width="200" height="100" rx="14" fill="#fff" stroke="#d9d6cc"/>
+  <text x="140" y="146" text-anchor="middle" font-size="15" fill="#8a8f8b">员工提问</text>
+  <text x="140" y="178" text-anchor="middle" font-size="18" fill="#22302a">新员工怎么</text>
+  <text x="140" y="200" text-anchor="middle" font-size="18" fill="#22302a">申请停车位？</text>
+
+  <!-- step 1 search -->
+  <rect x="300" y="96" width="250" height="128" rx="14" fill="#fff" stroke="#3d6b52" stroke-width="2"/>
+  <text x="425" y="130" text-anchor="middle" font-size="19" font-weight="700" fill="#3d6b52">① 在资料库里搜</text>
+  <text x="425" y="162" text-anchor="middle" font-size="15" fill="#5b625e">员工手册、制度文件</text>
+  <text x="425" y="186" text-anchor="middle" font-size="15" fill="#5b625e">找出最相关的几段</text>
+  <text x="425" y="210" text-anchor="middle" font-size="15" fill="#5b625e">「车位管理办法 第 3 条…」</text>
+
+  <!-- docs stack -->
+  <g transform="translate(372 268)">
+    <rect x="12" y="0" width="80" height="96" rx="6" fill="#e6ece7" stroke="#b9c8bd"/>
+    <rect x="6" y="6" width="80" height="96" rx="6" fill="#eef2ee" stroke="#b9c8bd"/>
+    <rect x="0" y="12" width="80" height="96" rx="6" fill="#fff" stroke="#b9c8bd"/>
+    <path d="M14 36 h52 M14 52 h52 M14 68 h40 M14 84 h48" stroke="#b9c8bd" stroke-width="3"/>
+  </g>
+  <text x="425" y="404" text-anchor="middle" font-size="15" fill="#5b625e">公司自己的资料</text>
+  <path d="M425 266 V230" stroke="#3d6b52" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a)"/>
+
+  <!-- step 2 prompt -->
+  <rect x="610" y="96" width="310" height="180" rx="14" fill="#fff" stroke="#3d6b52" stroke-width="2"/>
+  <text x="765" y="130" text-anchor="middle" font-size="19" font-weight="700" fill="#3d6b52">② 拼成一个新提示</text>
+  <rect x="632" y="148" width="266" height="54" rx="8" fill="#eef2ee"/>
+  <text x="765" y="172" text-anchor="middle" font-size="14" fill="#3a403c">请根据下面的资料回答问题：</text>
+  <text x="765" y="192" text-anchor="middle" font-size="14" fill="#3a403c">【搜到的那几段原文】</text>
+  <rect x="632" y="210" width="266" height="48" rx="8" fill="#eef2ee"/>
+  <text x="765" y="240" text-anchor="middle" font-size="14" fill="#3a403c">问题：新员工怎么申请停车位？</text>
+
+  <!-- step 3 answer -->
+  <rect x="610" y="322" width="310" height="120" rx="14" fill="#3d6b52"/>
+  <text x="765" y="358" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">③ 模型根据资料作答</text>
+  <text x="765" y="390" text-anchor="middle" font-size="15" fill="#dfeae2">入职满一个月后在 OA 提交申请……</text>
+  <text x="765" y="418" text-anchor="middle" font-size="14" fill="#cfe0d5">（出处：车位管理办法 第 3 条）</text>
+
+  <path d="M242 160 H294" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M552 160 H604" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M765 278 V316" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <text x="40" y="470" font-size="15" fill="#8a8f8b">模型不需要事先「学过」你的资料：它只是现场阅读搜到的内容，再用自己的语言能力组织答案</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="470" fill="#f7f6f0"/>
+  <text x="480" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">客服里用 AI：从全人工到全自动，中间有好几档</text>
+
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#d9e4dc"/>
+      <stop offset="1" stop-color="#3d6b52"/>
+    </linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3d6b52"/>
+    </marker>
+  </defs>
+  <rect x="70" y="96" width="800" height="14" rx="7" fill="url(#g)"/>
+  <path d="M860 103 H895" stroke="#3d6b52" stroke-width="3" marker-end="url(#a)"/>
+  <text x="70" y="140" font-size="15" fill="#5b625e">AI 参与越少</text>
+  <text x="890" y="140" text-anchor="end" font-size="15" fill="#5b625e">AI 参与越多</text>
+
+  <g font-size="17">
+    <rect x="40" y="166" width="205" height="210" rx="12" fill="#fff" stroke="#d9d6cc"/>
+    <text x="142" y="204" text-anchor="middle" font-weight="700" font-size="20" fill="#22302a">① 全人工</text>
+    <text x="142" y="246" text-anchor="middle" fill="#3a403c">客服人员</text>
+    <text x="142" y="272" text-anchor="middle" fill="#3a403c">自己看、自己回</text>
+    <text x="142" y="340" text-anchor="middle" font-size="14" fill="#8a8f8b">传统做法</text>
+
+    <rect x="265" y="166" width="205" height="210" rx="12" fill="#fff" stroke="#d9d6cc"/>
+    <text x="367" y="204" text-anchor="middle" font-weight="700" font-size="20" fill="#22302a">② AI 打下手</text>
+    <text x="367" y="246" text-anchor="middle" fill="#3a403c">AI 起草回复</text>
+    <text x="367" y="272" text-anchor="middle" fill="#3a403c">人确认后再发</text>
+    <text x="367" y="340" text-anchor="middle" font-size="14" fill="#8a8f8b">最稳妥的起点</text>
+
+    <rect x="490" y="166" width="205" height="210" rx="12" fill="#fff" stroke="#d9d6cc"/>
+    <text x="592" y="204" text-anchor="middle" font-weight="700" font-size="20" fill="#22302a">③ AI 先接待</text>
+    <text x="592" y="246" text-anchor="middle" fill="#3a403c">简单问题 AI 答</text>
+    <text x="592" y="272" text-anchor="middle" fill="#3a403c">复杂的转给人</text>
+    <text x="592" y="340" text-anchor="middle" font-size="14" fill="#8a8f8b">需要可靠的分流</text>
+
+    <rect x="715" y="166" width="205" height="210" rx="12" fill="#3d6b52"/>
+    <text x="817" y="204" text-anchor="middle" font-weight="700" font-size="20" fill="#fff">④ 全自动</text>
+    <text x="817" y="246" text-anchor="middle" fill="#eef3ef">AI 直接</text>
+    <text x="817" y="272" text-anchor="middle" fill="#eef3ef">回复所有客户</text>
+    <text x="817" y="340" text-anchor="middle" font-size="14" fill="#cfe0d5">出错代价要能承受</text>
+  </g>
+
+  <text x="480" y="430" text-anchor="middle" font-size="16" fill="#5b625e">稳妥的上线顺序：先内部试用 → 再让人审核把关 → 最后才直接面对客户</text>
+</svg>

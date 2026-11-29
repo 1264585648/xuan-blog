@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="520" fill="#f7f6f0"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3d6b52"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0583a"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">智能体：想一步，做一步，看结果，再想下一步</text>
+
+  <rect x="40" y="200" width="170" height="92" rx="14" fill="#fff" stroke="#d9d6cc"/>
+  <text x="125" y="236" text-anchor="middle" font-size="15" fill="#8a8f8b">你给的目标</text>
+  <text x="125" y="266" text-anchor="middle" font-size="17" fill="#22302a">调研三家竞品</text>
+
+  <!-- loop -->
+  <rect x="300" y="96" width="220" height="86" rx="14" fill="#3d6b52"/>
+  <text x="410" y="132" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">① 规划下一步</text>
+  <text x="410" y="160" text-anchor="middle" font-size="14" fill="#dfeae2">先搜 A 公司的定价</text>
+
+  <rect x="600" y="196" width="220" height="100" rx="14" fill="#fff" stroke="#3d6b52" stroke-width="2"/>
+  <text x="710" y="232" text-anchor="middle" font-size="19" font-weight="700" fill="#3d6b52">② 调用工具</text>
+  <text x="710" y="260" text-anchor="middle" font-size="14" fill="#5b625e">搜索、打开网页、</text>
+  <text x="710" y="280" text-anchor="middle" font-size="14" fill="#5b625e">运行代码、读写文件</text>
+
+  <rect x="300" y="316" width="220" height="86" rx="14" fill="#fff" stroke="#d9d6cc"/>
+  <text x="410" y="352" text-anchor="middle" font-size="19" font-weight="700" fill="#22302a">③ 看结果</text>
+  <text x="410" y="380" text-anchor="middle" font-size="14" fill="#5b625e">够了吗？要不要换个方法？</text>
+
+  <path d="M212 246 C 250 200, 260 150, 296 140" fill="none" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M522 140 C 640 140, 700 160, 708 190" fill="none" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M708 300 C 700 350, 640 360, 526 360" fill="none" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M300 352 C 250 330, 250 220, 304 182" fill="none" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="244" y="334" text-anchor="end" font-size="14" fill="#3d6b52">没做完</text>
+  <text x="244" y="352" text-anchor="end" font-size="14" fill="#3d6b52">继续循环</text>
+
+  <!-- done -->
+  <path d="M410 404 V440" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="330" y="444" width="160" height="50" rx="12" fill="#3d6b52"/>
+  <text x="410" y="476" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">交付结果</text>
+
+  <!-- human gate -->
+  <rect x="660" y="360" width="260" height="120" rx="14" fill="#fbf1ec" stroke="#b0583a" stroke-dasharray="6 5"/>
+  <text x="790" y="396" text-anchor="middle" font-size="17" font-weight="700" fill="#b0583a">要付钱、发出去、删东西？</text>
+  <text x="790" y="426" text-anchor="middle" font-size="15" fill="#6b4a3d">先停下来，等人确认</text>
+  <text x="790" y="454" text-anchor="middle" font-size="13" fill="#8a6f63">有后果、撤不回的操作，必须有人把关</text>
+  <path d="M760 300 V354" stroke="#b0583a" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#b)"/>
+</svg>
