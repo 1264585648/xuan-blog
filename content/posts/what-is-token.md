@@ -6,6 +6,7 @@ tags: AI 基础, Token, 上下文窗口, API 计费, 分词器
 summary: 订了 AI 会员三天就提示额度用完，API 账单比预想的贵，背后都是 token 在计数。本文用实测讲清 token 是什么、「中文更费 token」还成不成立、对话越长为什么越费，以及几条马上能用的省额度习惯。
 featured: false
 shelfId: ai-basics
+draft: true
 relatedIds: chatgpt-business-first-month-free, mcp-fundamentals-and-fast-encapsulation
 ---
 
