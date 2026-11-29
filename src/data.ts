@@ -107,7 +107,7 @@ export const shelves: Shelf[] = [
     id: 'ai-member-perks',
     index: '07',
     title: 'AI 会员免费领与官方福利',
-    description: '按官方页面核实 Google AI Pro 等 AI 会员的免费领取与试用活动，讲清资格、领取步骤、扣费与取消避坑。',
+    description: '按官方页面核实 Google AI Pro、ChatGPT Business 等 AI 会员的免费领取与试用活动，讲清资格、领取步骤、扣费与取消避坑。',
     count: 1,
   },
 ]
