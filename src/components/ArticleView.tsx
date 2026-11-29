@@ -124,6 +124,13 @@ export function ArticleView({ post, allPosts, onBack, onOpenPost }: ArticleViewP
           </header>
 
           <div className="article-page-body">
+            {post.draft && (
+              <p className="draft-banner" role="status">
+                <strong>草稿</strong>
+                <span>这篇文章尚未发布：不会出现在首页、文章列表和专题里，只有拿到链接的人能看到。</span>
+              </p>
+            )}
+
             <div className="reader-meta">
               <span className="meta-pill">{post.category}</span>
               <time dateTime={post.date}>{post.date}</time>
