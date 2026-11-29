@@ -5,7 +5,7 @@ category: 海外订阅
 tags: 海外订阅, Google AI Pro, Coursera, 免费试用
 summary: 注册任意一门 Google Career Certificate 送 3 个月 Google AI Pro，兑换截止 2027-01-31；课不免费、需绑付款方式，中国内地不在适用名单。
 featured: false
-shelfId: overseas-subscriptions
+shelfId: ai-member-perks
 ---
 
 **AI 会员充值（ChatGPT / Claude / Grok / Gemini）：[aieli.xyz](https://aieli.xyz) 全自动发货**

@@ -103,6 +103,13 @@ export const shelves: Shelf[] = [
     description: '从为什么叫「模型上下文协议」、与直调 API 的本质差异，到三大原语拆解与内部接口快速封装实战。',
     count: 1,
   },
+  {
+    id: 'ai-member-perks',
+    index: '07',
+    title: 'AI 会员免费领与官方福利',
+    description: '按官方页面核实 Google AI Pro 等 AI 会员的免费领取与试用活动，讲清资格、领取步骤、扣费与取消避坑。',
+    count: 1,
+  },
 ]
 
 export const projects: ProjectItem[] = [
