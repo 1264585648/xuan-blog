@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Menu, Moon, Sun } from './icons'
-import { postGroups, projects, shelves } from './data'
+import { draftPosts, postGroups, projects, shelves } from './data'
 import { ArticleView } from './components/ArticleView'
 import { ALL_CATEGORY, type ArchiveFilters } from './components/ArchiveSection'
 import { HomeView } from './components/HomeView'
@@ -19,6 +19,8 @@ import {
 } from './site'
 
 const flatPosts = postGroups.flatMap((group) => group.posts)
+// Published posts plus drafts: everything that can be opened by URL.
+const viewablePosts = [...flatPosts, ...draftPosts]
 
 const navCounts: Partial<Record<NavSection, number>> = {
   articles: flatPosts.length,
@@ -34,7 +36,7 @@ function getPostIdFromLocation(): string | null {
   const match = window.location.pathname.match(/^\/posts\/([^/]+)\/?$/)
   if (!match) return null
   const id = decodeURIComponent(match[1])
-  return flatPosts.some((post) => post.id === id) ? id : null
+  return viewablePosts.some((post) => post.id === id) ? id : null
 }
 
 function getSectionFromHash(): NavSection | null {
@@ -70,7 +72,7 @@ function App() {
   const pendingScroll = useRef<PendingScroll>(initialPendingScroll())
 
   const selectedPost = useMemo(
-    () => flatPosts.find((post) => post.id === selectedPostId) ?? null,
+    () => viewablePosts.find((post) => post.id === selectedPostId) ?? null,
     [selectedPostId],
   )
   const isHome = selectedPost === null
@@ -110,6 +112,16 @@ function App() {
 
   useEffect(() => {
     document.title = selectedPost ? `${selectedPost.title} — Xuan Blog` : SITE_TITLE
+  }, [selectedPost])
+
+  // Keep drafts out of search engines while they are being reviewed.
+  useEffect(() => {
+    if (!selectedPost?.draft) return
+    const robots = document.createElement('meta')
+    robots.name = 'robots'
+    robots.content = 'noindex, nofollow'
+    document.head.appendChild(robots)
+    return () => robots.remove()
   }, [selectedPost])
 
   const openPost = useCallback(

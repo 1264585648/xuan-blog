@@ -1433,6 +1433,25 @@ kbd {
   flex-wrap: wrap;
 }
 
+.draft-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  border: 1px dashed var(--accent);
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--ink-secondary);
+  font-size: 13.5px;
+}
+
+.draft-banner strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .meta-pill {
   padding: 2px 8px;
   border-radius: 999px;

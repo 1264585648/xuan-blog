@@ -33,6 +33,8 @@ export type Post = {
   readTime: string
   featured?: boolean
   shelfId?: string
+  /** Drafts open only by direct URL; they are left out of every list. */
+  draft: boolean
   sections: PostSection[]
   relatedIds: string[]
 }
@@ -367,14 +369,18 @@ const allParsedPosts: Post[] = Object.entries(markdownFiles)
       readTime: meta.readTime || `${estimatedMin} min`,
       featured: meta.featured === 'true',
       shelfId: meta.shelfId || undefined,
+      draft: meta.draft === 'true',
       sections: parseMarkdownSections(body),
       relatedIds,
     }
   })
   .sort((a, b) => b.date.localeCompare(a.date))
 
+/** Unpublished posts (`draft: true` in frontmatter), opened only via `/posts/<id>`. */
+export const draftPosts: Post[] = allParsedPosts.filter((post) => post.draft)
+
 const groupedMap = new Map<string, Post[]>()
-for (const post of allParsedPosts) {
+for (const post of allParsedPosts.filter((p) => !p.draft)) {
   const year = post.date.slice(0, 4)
   const list = groupedMap.get(year) ?? []
   list.push(post)
