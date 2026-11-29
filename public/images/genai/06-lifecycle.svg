@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="470" fill="#f7f6f0"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3d6b52"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b0583a"/>
+    </marker>
+  </defs>
+  <text x="480" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">一个生成式 AI 小项目的生命周期</text>
+
+  <g font-size="17">
+    <rect x="40" y="150" width="190" height="120" rx="14" fill="#3d6b52"/>
+    <text x="135" y="196" text-anchor="middle" font-weight="700" font-size="21" fill="#fff">① 定范围</text>
+    <text x="135" y="228" text-anchor="middle" fill="#dfeae2" font-size="15">先挑一件具体的事</text>
+    <text x="135" y="252" text-anchor="middle" fill="#dfeae2" font-size="15">比如：分类售后消息</text>
+
+    <rect x="270" y="150" width="190" height="120" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="365" y="196" text-anchor="middle" font-weight="700" font-size="21" fill="#22302a">② 搭原型</text>
+    <text x="365" y="228" text-anchor="middle" fill="#5b625e" font-size="15">写提示词，几小时</text>
+    <text x="365" y="252" text-anchor="middle" fill="#5b625e" font-size="15">就能跑起来</text>
+
+    <rect x="500" y="150" width="190" height="120" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="595" y="196" text-anchor="middle" font-weight="700" font-size="21" fill="#22302a">③ 内部评估</text>
+    <text x="595" y="228" text-anchor="middle" fill="#5b625e" font-size="15">拿真实例子测</text>
+    <text x="595" y="252" text-anchor="middle" fill="#5b625e" font-size="15">记下所有出错的</text>
+
+    <rect x="730" y="150" width="190" height="120" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="825" y="196" text-anchor="middle" font-weight="700" font-size="21" fill="#22302a">④ 上线和监控</text>
+    <text x="825" y="228" text-anchor="middle" fill="#5b625e" font-size="15">盯着真实使用</text>
+    <text x="825" y="252" text-anchor="middle" fill="#5b625e" font-size="15">发现新问题</text>
+  </g>
+
+  <path d="M232 210 H264" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M462 210 H494" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M692 210 H724" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <path d="M595 274 C 595 340, 365 340, 365 280" fill="none" stroke="#b0583a" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#b)"/>
+  <text x="608" y="306" text-anchor="start" font-size="15" fill="#b0583a">发现问题 → 回去改提示词</text>
+  <path d="M825 274 C 825 400, 365 400, 362 282" fill="none" stroke="#b0583a" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#b)"/>
+  <text x="600" y="400" text-anchor="middle" font-size="15" fill="#b0583a">上线后发现新问题 → 也回去改</text>
+
+  <text x="480" y="120" text-anchor="middle" font-size="16" fill="#5b625e">不是一条直线走到底，而是边试边改：这是一个「实验」的过程</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="540" fill="#f7f6f0"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b625e"/>
+    </marker>
+  </defs>
+  <text x="480" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">应届生测试：这件事能不能交给 AI？</text>
+
+  <rect x="230" y="84" width="500" height="112" rx="14" fill="#fff" stroke="#3d6b52" stroke-width="2"/>
+  <text x="480" y="124" text-anchor="middle" font-size="19" fill="#22302a">想象一位聪明的应届毕业生，</text>
+  <text x="480" y="154" text-anchor="middle" font-size="19" fill="#22302a">他<tspan font-weight="700" fill="#3d6b52">只能看到你写的这段说明</tspan>，</text>
+  <text x="480" y="184" text-anchor="middle" font-size="19" fill="#22302a">能把这件事做好吗？</text>
+
+  <path d="M380 198 L230 262" stroke="#5b625e" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M580 198 L730 262" stroke="#5b625e" stroke-width="2" marker-end="url(#a)"/>
+  <text x="270" y="232" font-size="17" font-weight="700" fill="#3d6b52">能</text>
+  <text x="672" y="232" font-size="17" font-weight="700" fill="#b0583a">不能</text>
+
+  <rect x="50" y="270" width="400" height="220" rx="14" fill="#3d6b52"/>
+  <text x="250" y="310" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">AI 大概率也能做</text>
+  <g font-size="16" fill="#eef3ef">
+    <text x="80" y="352">· 判断一条点评是好评还是差评</text>
+    <text x="80" y="382">· 把会议记录整理成待办清单</text>
+    <text x="80" y="412">· 按给定要求改写一段文案</text>
+    <text x="80" y="460" fill="#cfe0d5" font-size="15">直接拿 AI 试一试，就是最快的验证</text>
+  </g>
+
+  <rect x="510" y="270" width="400" height="220" rx="14" fill="#fff" stroke="#d9d6cc"/>
+  <text x="710" y="310" text-anchor="middle" font-size="21" font-weight="700" fill="#b0583a">AI 多半也做不好</text>
+  <g font-size="16" fill="#3a403c">
+    <text x="540" y="352">· 需要公司内部、只有你知道的信息</text>
+    <text x="540" y="382">· 需要多年经验才能拿捏的判断</text>
+    <text x="540" y="412">· 需要最新消息，却没给它资料</text>
+    <text x="540" y="460" fill="#8a8f8b" font-size="15">补上资料和说明，有时就能变成「能」</text>
+  </g>
+</svg>

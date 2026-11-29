@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="450" fill="#f7f6f0"/>
+  <text x="480" y="50" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">负责任地使用 AI：五个维度，落到个人就是五个问题</text>
+
+  <g font-size="15">
+    <rect x="30" y="90" width="168" height="290" rx="14" fill="#3d6b52"/>
+    <text x="114" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">公平</text>
+    <text x="114" y="158" text-anchor="middle" font-size="13" fill="#cfe0d5">Fairness</text>
+    <text x="114" y="208" text-anchor="middle" fill="#eef3ef">它会不会对</text>
+    <text x="114" y="232" text-anchor="middle" fill="#eef3ef">某些人不公平？</text>
+    <text x="114" y="300" text-anchor="middle" font-size="13" fill="#cfe0d5">用它筛简历、</text>
+    <text x="114" y="320" text-anchor="middle" font-size="13" fill="#cfe0d5">打分评价时</text>
+    <text x="114" y="340" text-anchor="middle" font-size="13" fill="#cfe0d5">要格外小心</text>
+
+    <rect x="214" y="90" width="168" height="290" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="298" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#22302a">透明</text>
+    <text x="298" y="158" text-anchor="middle" font-size="13" fill="#8a8f8b">Transparency</text>
+    <text x="298" y="208" text-anchor="middle" fill="#3a403c">别人知道这里</text>
+    <text x="298" y="232" text-anchor="middle" fill="#3a403c">用了 AI 吗？</text>
+    <text x="298" y="300" text-anchor="middle" font-size="13" fill="#8a8f8b">AI 生成的图文、</text>
+    <text x="298" y="320" text-anchor="middle" font-size="13" fill="#8a8f8b">客服机器人</text>
+    <text x="298" y="340" text-anchor="middle" font-size="13" fill="#8a8f8b">该说明就说明</text>
+
+    <rect x="398" y="90" width="168" height="290" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="482" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#22302a">隐私</text>
+    <text x="482" y="158" text-anchor="middle" font-size="13" fill="#8a8f8b">Privacy</text>
+    <text x="482" y="208" text-anchor="middle" fill="#3a403c">我贴进去的</text>
+    <text x="482" y="232" text-anchor="middle" fill="#3a403c">该不该贴？</text>
+    <text x="482" y="300" text-anchor="middle" font-size="13" fill="#8a8f8b">客户信息、身份证、</text>
+    <text x="482" y="320" text-anchor="middle" font-size="13" fill="#8a8f8b">公司机密，先看</text>
+    <text x="482" y="340" text-anchor="middle" font-size="13" fill="#8a8f8b">规定和工具版本</text>
+
+    <rect x="582" y="90" width="168" height="290" rx="14" fill="#fff" stroke="#d9d6cc"/>
+    <text x="666" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#22302a">安全</text>
+    <text x="666" y="158" text-anchor="middle" font-size="13" fill="#8a8f8b">Security</text>
+    <text x="666" y="208" text-anchor="middle" fill="#3a403c">它会不会被</text>
+    <text x="666" y="232" text-anchor="middle" fill="#3a403c">别人利用？</text>
+    <text x="666" y="300" text-anchor="middle" font-size="13" fill="#8a8f8b">能动手的 AI，</text>
+    <text x="666" y="320" text-anchor="middle" font-size="13" fill="#8a8f8b">权限越小越好，</text>
+    <text x="666" y="340" text-anchor="middle" font-size="13" fill="#8a8f8b">关键操作要确认</text>
+
+    <rect x="766" y="90" width="168" height="290" rx="14" fill="#3d6b52"/>
+    <text x="850" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">合乎道德</text>
+    <text x="850" y="158" text-anchor="middle" font-size="13" fill="#cfe0d5">Ethical use</text>
+    <text x="850" y="208" text-anchor="middle" fill="#eef3ef">这件事本身</text>
+    <text x="850" y="232" text-anchor="middle" fill="#eef3ef">该不该做？</text>
+    <text x="850" y="300" text-anchor="middle" font-size="13" fill="#cfe0d5">不造谣、不冒充、</text>
+    <text x="850" y="320" text-anchor="middle" font-size="13" fill="#cfe0d5">不拿它去伤害</text>
+    <text x="850" y="340" text-anchor="middle" font-size="13" fill="#cfe0d5">别人</text>
+  </g>
+  <text x="480" y="420" text-anchor="middle" font-size="15" fill="#5b625e">五个维度来自吴恩达课程中的负责任 AI 框架；每张卡片中间是个人使用时可以问自己的问题，下面是例子</text>
+</svg>

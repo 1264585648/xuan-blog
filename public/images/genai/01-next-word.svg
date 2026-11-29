@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="560" fill="#f7f6f0"/>
+  <text x="480" y="56" text-anchor="middle" font-size="26" font-weight="700" fill="#22302a">一句话，拆成很多道「填空题」</text>
+  <text x="480" y="92" text-anchor="middle" font-size="17" fill="#5b625e">原句：我最喜欢的早餐是豆浆配油条</text>
+
+  <text x="250" y="142" text-anchor="middle" font-size="15" fill="#8a8f8b" letter-spacing="2">输入 A（前面的字）</text>
+  <text x="760" y="142" text-anchor="middle" font-size="15" fill="#8a8f8b" letter-spacing="2">输出 B（下一个词）</text>
+
+  <g font-size="19">
+    <rect x="80" y="160" width="520" height="52" rx="10" fill="#fff" stroke="#d9d6cc"/>
+    <text x="104" y="193" fill="#22302a">我最喜欢的</text>
+    <path d="M612 186 H672" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="690" y="160" width="140" height="52" rx="10" fill="#3d6b52"/>
+    <text x="760" y="193" text-anchor="middle" fill="#fff" font-weight="700">早餐</text>
+
+    <rect x="80" y="224" width="520" height="52" rx="10" fill="#fff" stroke="#d9d6cc"/>
+    <text x="104" y="257" fill="#22302a">我最喜欢的早餐</text>
+    <path d="M612 250 H672" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="690" y="224" width="140" height="52" rx="10" fill="#3d6b52"/>
+    <text x="760" y="257" text-anchor="middle" fill="#fff" font-weight="700">是</text>
+
+    <rect x="80" y="288" width="520" height="52" rx="10" fill="#fff" stroke="#d9d6cc"/>
+    <text x="104" y="321" fill="#22302a">我最喜欢的早餐是</text>
+    <path d="M612 314 H672" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="690" y="288" width="140" height="52" rx="10" fill="#3d6b52"/>
+    <text x="760" y="321" text-anchor="middle" fill="#fff" font-weight="700">豆浆</text>
+
+    <rect x="80" y="352" width="520" height="52" rx="10" fill="#fff" stroke="#d9d6cc"/>
+    <text x="104" y="385" fill="#22302a">我最喜欢的早餐是豆浆</text>
+    <path d="M612 378 H672" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="690" y="352" width="140" height="52" rx="10" fill="#3d6b52"/>
+    <text x="760" y="385" text-anchor="middle" fill="#fff" font-weight="700">配</text>
+
+    <rect x="80" y="416" width="520" height="52" rx="10" fill="#fff" stroke="#d9d6cc"/>
+    <text x="104" y="449" fill="#22302a">我最喜欢的早餐是豆浆配</text>
+    <path d="M612 442 H672" stroke="#3d6b52" stroke-width="2.5" marker-end="url(#a)"/>
+    <rect x="690" y="416" width="140" height="52" rx="10" fill="#3d6b52"/>
+    <text x="760" y="449" text-anchor="middle" fill="#fff" font-weight="700">油条</text>
+  </g>
+
+  <text x="480" y="518" text-anchor="middle" font-size="16" fill="#5b625e">把海量文字都这样拆开，就得到了数以千亿计的练习题：这就是大语言模型的训练方式</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3d6b52"/>
+    </marker>
+  </defs>
+</svg>

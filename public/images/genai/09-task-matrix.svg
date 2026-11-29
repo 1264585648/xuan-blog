@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="960" height="600" fill="#f7f6f0"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b625e"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="25" font-weight="700" fill="#22302a">把工作拆成任务，按两个问题打分</text>
+  <text x="480" y="76" text-anchor="middle" font-size="15" fill="#5b625e">例子：一位新媒体运营的日常任务（位置是示意，你的情况可能不同）</text>
+
+  <!-- quadrants -->
+  <rect x="160" y="100" width="360" height="200" fill="#f1ece4"/>
+  <rect x="520" y="100" width="360" height="200" fill="#dfeae2"/>
+  <rect x="160" y="300" width="360" height="200" fill="#efeee9"/>
+  <rect x="520" y="300" width="360" height="200" fill="#ebf0ea"/>
+  <text x="176" y="126" font-size="15" font-weight="700" fill="#9a6a4f">价值高，但 AI 还做不好</text>
+  <text x="176" y="146" font-size="13" fill="#8a7a6e">先拆细，或者只让它打下手</text>
+  <text x="864" y="126" text-anchor="end" font-size="15" font-weight="700" fill="#3d6b52">优先从这里开始</text>
+  <text x="864" y="146" text-anchor="end" font-size="13" fill="#5b7a66">AI 做得好，又能省下大量时间</text>
+  <text x="176" y="468" font-size="15" font-weight="700" fill="#8a8f8b">暂时不用管</text>
+  <text x="176" y="488" font-size="13" fill="#9a9f9b">AI 帮不上，或帮了也省不了多少</text>
+  <text x="864" y="488" text-anchor="end" font-size="15" font-weight="700" fill="#6c8a76">顺手交给 AI</text>
+
+  <!-- axes -->
+  <path d="M160 500 H900" stroke="#5b625e" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M160 500 V88" stroke="#5b625e" stroke-width="2" marker-end="url(#a)"/>
+  <text x="520" y="532" text-anchor="middle" font-size="16" fill="#22302a">技术可行性：AI 能把这件事做好吗？（应届生测试、直接试一试）</text>
+  <text x="120" y="300" text-anchor="middle" font-size="16" fill="#22302a" transform="rotate(-90 120 300)">业务价值：做好了能省多少时间、带来多少价值？</text>
+  <text x="168" y="520" font-size="13" fill="#8a8f8b">低</text>
+  <text x="880" y="520" text-anchor="end" font-size="13" fill="#8a8f8b">高</text>
+
+  <!-- tasks -->
+  <g font-size="15">
+    <circle cx="700" cy="190" r="8" fill="#3d6b52"/><text x="716" y="195" fill="#22302a">写选题和文案初稿</text>
+    <circle cx="660" cy="245" r="8" fill="#3d6b52"/><text x="676" y="250" fill="#22302a">整理数据周报</text>
+    <circle cx="640" cy="350" r="8" fill="#5c8a70"/><text x="656" y="355" fill="#22302a">回复常见评论私信</text>
+    <circle cx="790" cy="420" r="8" fill="#5c8a70"/><text x="696" y="448" fill="#22302a">起标题、改错别字</text>
+    <circle cx="290" cy="185" r="8" fill="#b0583a"/><text x="306" y="190" fill="#22302a">和品牌方谈合作</text>
+    <circle cx="390" cy="250" r="8" fill="#b0583a"/><text x="406" y="255" fill="#22302a">策划爆款活动</text>
+    <circle cx="300" cy="420" r="8" fill="#9a9f9b"/><text x="316" y="425" fill="#22302a">线下拍摄素材</text>
+  </g>
+</svg>
