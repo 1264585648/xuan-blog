@@ -6,7 +6,7 @@ tags: AI 订阅, 优惠汇总, Kiro, Perplexity, API 额度, 云服务器, 创�
 summary: 只收官方可查、按条款就能参加的优惠，不收中转站、代充、共享号、注册机。每条写清给什么、谁能领、截止日期和官方链接，附一份「看着像羊毛但别碰」清单。
 featured: false
 shelfId: ai-member-perks
-relatedIds: subscription-api-credits, chatgpt-business-first-month-free, coursera-google-career-certificate-ai-pro
+relatedIds: subscription-api-credits, free-web-search-api-for-agents, kiro-save-money-guide
 draft: true
 ---
 
@@ -58,13 +58,13 @@ draft: true
 | 优惠 | 给什么 | 谁能领 | 截止 | 官方链接 |
 |---|---|---|---|---|
 | Kiro 首次升级 Pro | 升级当月剩下的天数免费 + 500 试用 credits（12 个月内有效） | 第一次从免费版升级的用户 | 11 月 1 日起长期 | [kiro.dev](https://kiro.dev/blog/kiros-new-free-trial-gives-you-500-extra-credits/) |
-| Kiro 学生版 | 每月 1,000 credits，免费 1 年，不用信用卡 | 名单内高校的学生（已扩到 16 国 121 所新增高校），只能验证一次 | 长期 | [kiro.dev/students](https://kiro.dev/students/) |
+| Kiro 学生版 | 每月 1,000 credits，免费 1 年，不用信用卡 | 名单内高校的学生（已扩到 16 国 121 所新增高校），年满 18 岁 | 长期 | [kiro.dev/students](https://kiro.dev/students/) |
 | Kiro 免费版 | 每月 50 credits | 所有人 | 长期 | [kiro.dev/pricing](https://kiro.dev/pricing/) |
 | Google Antigravity 免费版 | 有每周刷新的基础额度，Tab 补全不限次 | 支持地区的个人用户 | 长期 | [antigravity.google](https://antigravity.google/pricing) |
 | GitHub Copilot 学生 | 学生免费用 Copilot | 通过 GitHub Education 学生认证 | 长期，每月复核资格 | [docs.github.com](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) |
 
 > [!TIP]
-> Kiro 首次升级要挑时间：**月初升级免费的天数最多**。不想续费的话，记得在下个月 1 号扣费前降级。
+> Kiro 首次升级要挑时间：**月初升级免费的天数最多**。不想续费的话，记得在下个月 1 号扣费前降级。Kiro 各种省钱用法详见 [这篇](/posts/kiro-save-money-guide)。
 
 ## 五、API 额度和免费算力
 
@@ -79,7 +79,7 @@ draft: true
 > [!WARNING]
 > X API 那条：从 10 月 19 日到 11 月 23 日，开发者论坛上约 10 个帖子反映，首单买 $5 的只收到 $5，买 $10 的收到 $10，官方客服在查但还没结论。本质是**充多少送多少**，不是白送，按需要再充。
 
-免费联网搜索 API（给 Agent 接搜索用），各家都有单账号免费额度：Tavily 每月 1,000 次、Exa 每月 $10、Brave 每月 $5（需绑卡）。只用一个号，「多号叠加」违反条款。
+免费联网搜索 API（给 Agent 接搜索用），各家都有单账号免费额度：Tavily 每月 1,000 credits、Exa 每月 $10、Brave 每月 $5（需绑卡）。只用一个号，「多号叠加」违反条款。10 家的完整对比和接入方法见 [这篇](/posts/free-web-search-api-for-agents)。
 
 ## 六、云服务器和部署
 
